@@ -1,0 +1,25 @@
+{
+  "name": "@dominikcsiszer/capacitor-logger",
+  "version": "0.1.0",
+  "description": "Logger for Angular/Ionic Capacitor with multi-transport support",
+  "author": "Dominik Csiszer",
+  "license": "MIT",
+  "publishConfig": { 
+    "access": "public" 
+  },
+  "peerDependencies": {
+    "@angular/core": ">=16 <21",
+    "@angular/common": ">=16 <21",
+    "rxjs": ">=7 <8"
+  },
+  "sideEffects": false,
+  "typings": "index.d.ts",
+  "module": "fesm2022/dominikcsiszer-capacitor-logger.mjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "esm2022": "./fesm2022/dominikcsiszer-capacitor-logger.mjs",
+      "default": "./fesm2022/dominikcsiszer-capacitor-logger.mjs"
+    }
+  }
+}
