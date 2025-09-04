@@ -8,7 +8,7 @@ export interface ConsoleTransportOptions {
 export function createConsoleTransport(
   opts: ConsoleTransportOptions = {}
 ): Transport {
-  const min = opts.minLevel ?? "debug"; // kérés szerint debug-tól logoljon konzolra
+  const min = opts.minLevel ?? "debug"; // default min level
   return {
     log(entry: LogRecord) {
       if (!meetsLevel(min, entry.level)) return;
